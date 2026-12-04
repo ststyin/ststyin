@@ -374,10 +374,6 @@
 <rect x="1150" y="116" width="20" height="20" rx="3" fill="#e4e9dd"/>
 <rect x="1150" y="138" width="20" height="20" rx="3" fill="#e4e9dd"/>
 </g><g id="contributions">
-<g data-cell="0,3"><title>2025-12-03: 2 contributions</title>
-<rect x="6" y="72" width="20" height="20" rx="3" fill="#c5e6ad"/>
-<path d="M9 75h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
-</g>
 <g data-cell="1,1"><title>2025-12-08: 5 contributions</title>
 <rect x="28" y="28" width="20" height="20" rx="3" fill="#c5e6ad"/>
 <path d="M31 31h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
@@ -941,6 +937,10 @@
 <g data-cell="52,3"><title>2026-12-02: 2 contributions</title>
 <rect x="1150" y="72" width="20" height="20" rx="3" fill="#c5e6ad"/>
 <path d="M1153 75h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
+</g>
+<g data-cell="52,4"><title>2026-12-03: 4 contributions</title>
+<rect x="1150" y="94" width="20" height="20" rx="3" fill="#c5e6ad"/>
+<path d="M1153 97h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 </g>
 </svg>
